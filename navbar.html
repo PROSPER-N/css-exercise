@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Syne:wght@400..800&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-950">
+
+    <style>
+        .poppins-thin {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.poppins-extralight {
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.poppins-light {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-medium {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.poppins-extrabold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.poppins-black {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.poppins-thin-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.poppins-extralight-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.poppins-light-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.poppins-regular-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.poppins-medium-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.poppins-semibold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.poppins-bold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.poppins-extrabold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.poppins-black-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+
+.syne-syne {
+  font-family: "Syne", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+    </style>
+    <!-- NAVBAR -->
+    <nav class="bg-zinc-800 border border-slate-400 rounded-lg p-2 items-center flex gap-2 text-white py-3 px-2 shrink-0 justify-between m-5">
+        <!--logo-->
+        <div class="h-10 text-white flex gap-2 items-center font-bold pl-4">
+            <div class="text-center content-center bg-violet-800 rounded-md w-8 h-8 hover:bg-violet-900">
+                M
+            </div>
+            <span>MyBrand</span>
+        </div>
+
+        <!-- links -->
+        <ul class="flex gap-5">
+            <li><a class="text-slate-400 hover:text-white hover:bg-slate-600 hover:rounded-lg px-2 py-1.5 transition" href="#">Home</a></li>
+            <li><a class="text-slate-400 hover:text-white hover:bg-slate-600 hover:rounded-lg px-2 py-1.5 transition" href="#">About</a></li>
+            <li><a class="text-slate-400 hover:text-white hover:bg-slate-600 hover:rounded-lg px-2 py-1.5 transition" href="#">Services</a></li>
+            <li><a class="text-slate-400 hover:text-white hover:bg-slate-600 hover:rounded-lg px-2 py-1.5 transition" href="#">Contact</a></li>
+        </ul>
+
+
+        <!-- apply button -->
+        <div>
+            <button class="bg-violet-800 hover:bg-violet-700 text-white font-bold py-2 px-4 rounded-full">Apply Now→</button>
+        </div>
+    </nav>
+
+    <!-- hero section -->
+    <section class="flex flex-col text-center border border-slate-400 rounded-lg h-screen lg:gap-16 md:flex-row items-center gap-8 lg:gap-16 px-10 py-10 sm:px-10 sm:py-16 bg-gray-950 m-5">
+        <!-- text content -->
+        <div class="flex-1 text-center content-center md:text-left pl-4">
+            <h1 class="text-4xl font-extrabold lg:text-7xl lg:w-150 md:text-4xl text-white leading-tight syne-syne">
+                Big Headline <br> Goes Here
+            </h1>
+            <p class="text-slate-400 mb-6 max-w-md mx-auto md:mx-0">
+                Supporting text for the hero. Describes the <br> value in one or two sentences
+            </p>
+            <button class="bg-violet-800 hover:bg-violet-500 text-white px-6 py-3 rounded-xl transition cursor-pointer">Get Started ⇾</button>
+        </div>
+
+        <!-- image -->
+        <div class="items-center content-center w-full">
+            <img src="hero-image.jpg" class="w-full h-[30rem] rounded-xl sm:pl-9 sm:h-[20rem]"/>
+        </div>
+    </section>
+
+    <section class="mx-5 border border-slate-400 rounded-lg flex justify-center">
+        <div class="flex flex-col gap-4 p-5 bg-gray-950 w-[30rem] ">
+        <h2 class="bg-gray-950 text-white font-bold text-center text-2xl">Registration Form</h2>
+        <div class="flex flex-col gap-4 border border-zinc-700 bg-mist-900 pl-7 pr-8 pt-7 pb-3 rounded-2xl">
+        <div class="flex flex-col gap-1.5">
+        <h2 class="text-2xl text-white font-bold">Create an account</h2>
+        <p class="text-slate-500 font-medium mb-6">Fill in your detail to get started</p>
+        </div>
+
+        <div class="flex gap-2">
+        <div class="flex flex-col gap-1.5 flex-1">
+        <label class="text-xs font-medium text-slate-300">First Name</label>
+        <input type="text" placeholder="Ama" class="bg-slate-950 border border-zinc-700 focus:border-violet-500 focus-ring-2 focus-ring-violet-500/20 rounded-lg px-3.5 py-2.5 text-sm text-white outline-none transition">
+        </div>
+
+        <div class="flex flex-col gap-1.5 flex-1">
+        <label class="text-xs font-medium text-slate-300">Last Name</label>
+        <input type="text" placeholder="Kofi" class="bg-slate-950 border border-zinc-700 focus:border-violet-500 focus-ring-2 focus-ring-violet-500/20 rounded-lg px-3.5 py-2.5 text-sm text-white outline-none transition">
+        </div>
+        </div>
+
+        <div class="flex flex-col gap-1.5 flex-1">
+        <label class="text-xs font-medium text-slate-300">Email</label>
+        <input type="email" placeholder="example@gmail.com" class="bg-slate-950 border border-zinc-700 focus:border-violet-500 focus-ring-2 focus-ring-violet-500/20 rounded-lg px-3.5 py-2.5 text-sm text-white outline-none transition">
+        </div>
+
+        <div class="flex flex-col gap-1.5 flex-1">
+        <div class="flex justify-between items-center">
+        <label class="text-xs font-medium text-slate-300">Password</label>
+        <a href="#" class="text-xs font-medium text-purple-500 hover:text-purple-400 transition">Forgot?</a>
+        </div>
+        <input type="password" placeholder="........" class="bg-slate-950 border border-zinc-700 focus:border-violet-500 focus-ring-2 focus-ring-violet-500/20 rounded-lg px-3.5 py-2.5 text-sm text-white outline-none transition">
+        </div>
+
+        <!-- <div class="flex flex-row gap-2 w-full">
+        <div class="flex gap-1.5 w-full">
+        <div class="flex-1">
+            <hr class="border-2 border-green-300 rounded-lg">
+        </div>
+
+        <div class="flex-1">
+            <hr class="border-2 border-green-300 rounded-lg">
+        </div>
+
+        <div class="flex-1">
+            <hr class="border-2 border-yellow-500 rounded-lg">
+        </div>
+
+        <div class="flex-1">
+            <hr class="border-2 border-slate-700 rounded-lg">
+        </div>
+        </div>
+        <div class="text-left">
+            <p class="text-xs text-slate-400">Password Strength:<span class="text-yellow-500 font-semibold">Medium</span></p>
+        </div>
+        </div> -->
+
+        <div class="block w-full space-y-2">
+        <!-- Flex container strictly for the 4 bars -->
+        <div class="flex gap-1.5 w-full">
+            <hr class="flex-1 border-2 border-green-300 rounded-lg">
+            <hr class="flex-1 border-2 border-green-300 rounded-lg">
+            <hr class="flex-1 border-2 border-yellow-500 rounded-lg">
+            <hr class="flex-1 border-2 border-slate-700 rounded-lg">
+        </div>
+
+        <!-- Text forced to a new line on the left -->
+        <div class="block w-full text-left clear-both">
+        <p class="text-xs text-slate-400 m-0 p-0 inline-block">
+        Password Strength: <span class="text-yellow-500 font-semibold">Medium</span>
+        </p>
+        </div>
+        </div>
+
+        <div class="flex flex-col gap-1.5 flex-1">
+        <label class="text-xs font-medium text-slate-300">Role</label>
+        <input type="text" placeholder="Select your role..." class="bg-slate-950 border border-zinc-700 focus:border-violet-500 focus-ring-2 focus-ring-violet-500/20 rounded-lg px-3.5 py-2.5 text-sm text-white outline-none transition">
+        </div>
+
+        <div>
+            <div>
+                <input type="checkbox">
+                <label class="text-slate-400 px-2">I agree to the <a href="#" class="text-violet-400">Terms of Service</a> and <a href="#" class="text-violet-400">Privacy Policy</a></label>
+            </div>
+            <div>
+                <input type="checkbox">
+                <label class="text-slate-400 px-2">Send me product updates and tips</label>
+            </div>
+        </div>
+
+        <div class="flex flex-col gap-1.5 flex-1">
+        <label class="text-xs font-medium text-rose-500">Phone (validation error example)</label>
+        <input type="text" placeholder="0200-INVALID" class="bg-slate-950 border border-rose-500 focus:border-violet-500 focus-ring-2 focus-ring-rose-500/20 rounded-lg px-3.5 py-2.5 text-sm text-white outline-none transition">
+        <p class="text-rose-500 text-xs">◬Please enter a valid number</p>
+        </div>
+
+        <div>
+            <button type="submit" class="w-full bg-violet-600 hover:bg-violet-500 text-white text-center px-6 py-3 mb-3 rounded-xl transition cursor-pointer">Create Account ⇾</button>
+
+            <p class="text-slate-700 text-center text-xs">Already have an account? <a href="#" class="text-violet-500">sign in</a></p>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <h2 class="bg-gray-950 text-2xl text-white font-bold text-center">Profile Cards</h2>
+    <section class="bg-gray-950 grid sm:grid-cols-2 lg:grid-cols-3 p-6 gap-4 border border-slate-400 rounded-lg m-5">
+        <!-- first container card -->
+        <div class="group flex flex-col gap-4 bg-mist-800 border border-ink-600 hover:border-violet-500/50 rounded-2xl p-6 transition-all hover:-translate-y-1">
+            <div class="flex items-center justify-between">
+                <div class="w-10 h-10 rounded-xl bg-violet-600/20 flex items-center justify-center text-violet-400">T</div>
+                <span class="text-xs font-mono text-violet-400 bg-violet-400/10 px-2 py-0.5 rounded-full">New</span>
+            </div>
+            <!-- body -->
+            <div class="flex flex-col gap-1.5">
+                <h2 class="font-bold text-white font-base">Lighting Fast</h2>
+                <p class="text-slate-400 text-xs leading-relaxed">Optimised rendering pipline delivers sub-50ms response times on every interaction.</p>
+            </div>
+            <!-- footer -->
+            <div class="mt-auto pt-4 border-t border-ink-700 flex items-center justify-between">
+                    <span class="text-xs text-slate-500">Performance</span>
+                    <a href="#" class="text-xs text-violet-400 hover:text-violet-300">Learn More ⇾</a>
+                </div>
+        </div>
+
+        <!-- second container card -->
+        <div class="group flex flex-col gap-4 bg-mist-800 border border-ink-600 hover:border-violet-500/50 rounded-2xl p-6 transition-all hover:-translate-y-1">
+            <div class="flex items-center justify-between">
+                <div class="w-10 h-10 rounded-xl bg-violet-600/20 flex items-center justify-center text-violet-400">T</div>
+                <span class="text-xs font-mono text-green-300 bg-green-400/10 px-2 py-0.5 rounded-full">Stable</span>
+            </div>
+            <!-- body -->
+            <div class="flex flex-col gap-1.5">
+                <h2 class="font-bold text-white font-base">Enterprise Security</h2>
+                <p class="text-slate-400 text-xs leading-relaxed">End-to-end encryption and SOC 2 compliance built into every layer of the stack.</p>
+            </div>
+            <!-- footer -->
+            <div class="mt-auto pt-4 border-t border-ink-700 flex items-center justify-between">
+                    <span class="text-xs text-slate-500">Security</span>
+                    <a href="#" class="text-xs text-sky-300 hover:text-violet-300">Learn More ⇾</a>
+                </div>
+        </div>
+
+        <!-- third container card -->
+        <div class="group flex flex-col gap-4 bg-mist-800 border border-ink-600 hover:border-violet-500/50 rounded-2xl p-6 transition-all hover:-translate-y-1">
+            <div class="flex items-center justify-between">
+                <div class="w-10 h-10 rounded-xl bg-violet-600/20 flex items-center justify-center text-violet-400">T</div>
+                <span class="text-xs font-mono text-gray-400 bg-slate-950/10 px-2 py-0.5 rounded-full">Global</span>
+            </div>
+            <!-- body -->
+            <div class="flex flex-col gap-1.5">
+                <h2 class="font-bold text-white font-base">Wordwide CND</h2>
+                <p class="text-slate-400 text-xs leading-relaxed">240 edge nodes across continents. your users get fast delivery wherever they are.</p>
+            </div>
+            <!-- footer -->
+            <div class="mt-auto pt-4 border-t border-ink-700 flex items-center justify-between">
+                    <span class="text-xs text-slate-500">Infrastructure</span>
+                    <a href="#" class="text-xs text-green-300 hover:text-green-300">Learn More ⇾</a>
+            </div>
+        </div>
+    </section>
+
+        <!-- Vertical Profile Card -->
+        <h2 class="bg-gray-950 text-2xl text-white font-bold text-center">Vertical Profile Cards</h2>
+    <section class="bg-gray-950 grid sm:grid-cols-2 lg:grid-cols-1 p-6 gap-2 border border-slate-400 rounded-lg m-5">
+        <div class="group flex flex-col gap-4 bg-mist-800 border border-ink-600 hover:border-violet-500/50 rounded-2xl p-6 transition-all hover:-translate-y-1">
+            <div class="flex items-center justify-between gap-3">
+                <div class="w-10 h-10 rounded-2xl bg-sky-400/50 flex items-center justify-center text-white">AK</div>
+                <div class="flex flex-col flex-1">
+                    <h2 class="font-bold text-white font-base">Ama Kofi</h2>
+                    <p class="text-slate-400 text-xs leading-relaxed">Senior Frontend Developer • Accra, Ghana</p>
+                </div>
+                <span class="text-xs font-mono text-green-400 bg-green-400/10 px-2 py-0.5 rounded-full">● Online</span>
+            </div>
+        </div>
+
+        <div class="group flex flex-col gap-4 bg-mist-800 border border-ink-600 hover:border-violet-500/50 rounded-2xl p-6 transition-all hover:-translate-y-1">
+            <div class="flex items-center justify-between gap-3">
+                <div class="w-10 h-10 rounded-2xl bg-red-500/90 flex items-center justify-center text-white">KM</div>
+                <div class="flex flex-col flex-1">
+                    <h2 class="font-bold text-white font-base">Kwame Mensah</h2>
+                    <p class="text-slate-400 text-xs leading-relaxed">Product Designer • Kumasi, Ghana</p>
+                </div>
+                <span class="text-xs font-mono text-gray-500 bg-slate-950/20 px-2 py-0.5 rounded-full">● Away</span>
+            </div>
+        </div>
+
+        <div class="group flex flex-col gap-4 bg-mist-800 border border-ink-600 hover:border-violet-500/50 rounded-2xl p-6 transition-all hover:-translate-y-1">
+            <div class="flex items-center justify-between gap-3">
+                <div class="w-10 h-10 rounded-2xl bg-cyan-300/70 flex items-center justify-center text-white">EA</div>
+                <div class="flex flex-col flex-1">
+                    <h2 class="font-bold text-white font-base">Efua Asante</h2>
+                    <p class="text-slate-400 text-xs leading-relaxed">Full-Stack Engineer • Cape Coast, Ghana</p>
+                </div>
+                <span class="text-xs font-mono text-green-400 bg-green-400/10 px-2 py-0.5 rounded-full">● Online</span>
+            </div>
+        </div>
+    </section>
+
+        <!-- Stat Cards -->
+        <h2 class="bg-gray-950 text-white text-center font-bold text-2xl">Stats Card</h2>
+    <section class="bg-gray-950 grid sm:grid-cols-2 lg:grid-cols-4 p-6 gap-2 border border-slate-400 rounded-lg m-5">
+        <div class="group flex flex-col gap-4 bg-mist-800 border border-ink-600 hover:border-violet-500/50 rounded-3xl p-6 transition-all hover:-translate-y-1">
+            <div class="flex flex-col gap-1">
+                <span class="flex items-center text-slate-600">USERS</span>
+                <h2 class="font-medium text-white font-base text-5xl syne-syne">48.2K</h2>
+                <p class="text-green-400 leading-relaxed">↑ 12.4% this month</p>
+            </div>
+        </div>
+
+        <!-- second stat card -->
+        <div class="group flex flex-col gap-4 bg-mist-800 border border-ink-600 hover:border-violet-500/50 rounded-3xl p-6 transition-all hover:-translate-y-1">
+            <div class="flex flex-col gap-1">
+                <span class="flex items-center text-slate-600">REVENUE</span>
+                <h2 class="font-medium text-white font-base text-5xl syne-syne">$9.1K</h2>
+                <p class="text-green-400 leading-relaxed">↑ 8.0% this month</p>
+            </div>
+        </div>
+
+        <!-- third stat card -->
+        <div class="group flex flex-col gap-4 bg-mist-800 border border-ink-600 hover:border-violet-500/50 rounded-2xl p-6 transition-all hover:-translate-y-1">
+            <div class="flex flex-col gap-1">
+                <span class="flex items-center text-slate-600">REQUEST</span>
+                <h2 class="font-medium text-white font-base text-5xl syne-syne">1.3M</h2>
+                <p class="text-rose-400 leading-relaxed">↑ 2.1% this month</p>
+            </div>
+        </div>
+
+        <!-- fourth stat card -->
+        <div class="group flex flex-col gap-4 bg-mist-800 border border-ink-600 hover:border-violet-500/50 rounded-3xl p-6 transition-all hover:-translate-y-1">
+            <div class=" flex flex-col gap-1">
+                <span class="flex items-center text-slate-600">UPTIME</span>
+                <h2 class="font-medium text-white font-base text-5xl syne-syne">99.9%</h2>
+                <p class="text-green-400 leading-relaxed">↑ All system go</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Table -->
+    <section class="text-white border border-slate-400 rounded-lg m-5 p-6">
+        <!-- <div class="relative mb-5">
+            <button class="flex items-center gap-2 bg-mist-950 border border-slate-700 px-4 py-2.5 rounded-xl">
+                <span class="text-slate-400">Filter by Status</span>
+                <svg viewBox="0 0 20 20" fill="currentColor" data-slot="icon" aria-hidden="true" class="-mr-1 size-5 text-gray-400">
+                <path d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd" fill-rule="evenodd" />
+                </svg>
+            </button>
+
+            <div class="absolute bottom-0 left-45 mt-5 w-52 bg-ink-800 border border-slate-700 rounded-xl shadow-xl z-20">
+                <div class="flex ">
+                    <button class="px-1 py-1 text-sm bg-mist-950 hover:bg-ink-700 rounded-lg transition text-left flex gap-20 items-center">
+                        <div class="flex gap-2 items-center">
+                        <span class="w-8 h-8 rounded-2xl bg-sky-500/60 flex items-center justify-center text-white">AK</span>
+                        <h2 class="text-slate-400 font-base text-center">Ama Kofi</h2>
+                        </div>
+                        <svg viewBox="0 0 20 20" fill="currentColor" data-slot="icon" aria-hidden="true" class="-mr-1 size-5 text-gray-400">
+                        <path d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd" fill-rule="evenodd" />
+                        </svg>
+                    </button>
+
+                    <button class="absolute left-60 bottom-0 h-10 p-3 bg-mist-950 text-white border border-slate-700 rounded-xl text-center flex items-center">...</button>
+                </div>
+            </div>
+        </div> -->
+
+        <div class="flex items-center gap-3 mb-5">
+
+  <!-- 1. Filter by Status button -->
+  <button class="flex items-center gap-2 border border-slate-700 bg-slate-900 hover:bg-slate-800 px-4 py-2.5 rounded-xl text-slate-400 text-sm transition">
+    <span>Filter by Status</span>
+    <!-- Chevron icon -->
+    <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" class="w-4 h-4 text-gray-400">
+      <path fill-rule="evenodd" clip-rule="evenodd"
+        d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z"/>
+    </svg>
+  </button>
+
+  <!-- 2. User selector — AK Ama Kofi -->
+  <button class="flex items-center gap-2 border border-slate-700 bg-slate-900 hover:bg-slate-800 px-3 py-2 rounded-xl text-sm transition">
+    <!-- Avatar circle -->
+    <span class="w-7 h-7 rounded-full bg-sky-500/60 flex items-center justify-center text-white text-xs font-bold">
+      AK
+    </span>
+    <!-- Name -->
+    <span class="text-slate-300">Ama Kofi</span>
+    <!-- Chevron icon -->
+    <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" class="w-4 h-4 text-gray-400">
+      <path fill-rule="evenodd" clip-rule="evenodd"
+        d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z"/>
+    </svg>
+  </button>
+
+  <!-- 3. More options button -->
+  <button class="w-10 h-10 flex items-center justify-center border border-slate-700 bg-slate-900 hover:bg-slate-800 rounded-xl text-slate-400 hover:text-white text-lg transition">
+    ···
+  </button>
+
+</div>
+
+        
+                <!-- <div class="flex justify-between bg-slate-900 rounded-lg p-2">
+                    <div class="flex gap-3 items-center justify-center px-5">
+                        <h3 class="font-medium text-2xl">Team Members</h3>
+                        <span class="text-sm font-mono text-gray-500 bg-mist-950/70 px-2 h-5 content-center rounded-full">6 Users</span>
+                    </div>
+
+                    <div class="flex gap-2">
+                    <button class="flex items-center gap-2 bg-mist-950 border border-ink-600 px-4 py-2.5 w-50 rounded-xl">
+                    <span class="text-slate-600 text-sm">Search...</span>
+                    </button>
+
+                    <button class="bg-mist-950 border border-ink-600 px-2 py-2 w-25 rounded-xl">
+                    <span class="text-slate-300 font-medium">⇩ Export</span>
+                    </button>
+
+                    <button class="bg-mist-950 px-2 py-2 w-30 rounded-xl bg-violet-600">
+                        + Add User
+                    </button>
+                    </div>
+                </div> -->
+
+                <div class="w-full max-w-5xl bg-[#13151e] rounded-xl border border-white/10 overflow-hidden">
+ 
+    <!-- Header -->
+    <div class="flex items-center justify-between px-6 py-4 border-b border-white/10">
+      <div class="flex items-center gap-3">
+        <h2 class="text-white font-semibold text-base">Team Members</h2>
+        <span class="text-xs text-gray-400 bg-white/10 px-2 py-0.5 rounded-full">6 users</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <!-- Search -->
+        <div class="flex items-center gap-2 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5">
+          <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0z"/>
+          </svg>
+          <input type="text" placeholder="Search..." class="bg-transparent text-sm text-gray-300 placeholder-gray-500 outline-none w-40"/>
+        </div>
+        <!-- Export -->
+        <button class="flex items-center gap-2 text-sm text-gray-300 bg-white/5 border border-white/10 hover:bg-white/10 transition px-3 py-1.5 rounded-lg">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2M7 10l5 5 5-5M12 15V3"/>
+          </svg>
+          Export
+        </button>
+        <!-- Add User -->
+        <button class="flex items-center gap-2 text-sm text-white bg-purple-600 hover:bg-purple-700 transition px-3 py-1.5 rounded-lg font-medium">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+          </svg>
+          Add User
+        </button>
+      </div>
+    </div>
+ 
+    <!-- Table -->
+    <table class="w-full text-sm">
+      <thead>
+        <tr class="text-gray-500 text-xs uppercase tracking-wide border-b border-white/10">
+          <th class="px-6 py-3 text-left w-10">
+            <input type="checkbox" class="rounded bg-white/10 border-white/20 accent-purple-500"/>
+          </th>
+          <th class="px-4 py-3 text-left">User</th>
+          <th class="px-4 py-3 text-left">Role</th>
+          <th class="px-4 py-3 text-left">Status</th>
+          <th class="px-4 py-3 text-left">Joined</th>
+          <th class="px-4 py-3 text-left">Actions</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-white/5">
+ 
+        <!-- Row 1 -->
+        <tr class="hover:bg-white/5 transition">
+          <td class="px-6 py-4">
+            <input type="checkbox" class="rounded bg-white/10 border-white/20 accent-purple-500"/>
+          </td>
+          <td class="px-4 py-4">
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-blue-500 flex items-center justify-center text-white text-xs font-bold flex-shrink-0">AK</div>
+              <div>
+                <p class="text-white font-medium">Ama Kofi</p>
+                <p class="text-gray-500 text-xs">ama@example.com</p>
+              </div>
+            </div>
+          </td>
+          <td class="px-4 py-4">
+            <span class="text-purple-400 bg-purple-500/10 border border-purple-500/20 text-xs px-2.5 py-1 rounded-full">Admin</span>
+          </td>
+          <td class="px-4 py-4">
+            <span class="flex items-center gap-1.5 text-green-400 text-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-green-400"></span> Active
+            </span>
+          </td>
+          <td class="px-4 py-4 text-gray-400 text-sm">Jan 12, 2025</td>
+          <td class="px-4 py-4">
+            <button class="text-gray-500 hover:text-white transition">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/>
+              </svg>
+            </button>
+          </td>
+        </tr>
+ 
+        <!-- Row 2 -->
+        <tr class="hover:bg-white/5 transition">
+          <td class="px-6 py-4">
+            <input type="checkbox" class="rounded bg-white/10 border-white/20 accent-purple-500"/>
+          </td>
+          <td class="px-4 py-4">
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-orange-500 flex items-center justify-center text-white text-xs font-bold flex-shrink-0">KM</div>
+              <div>
+                <p class="text-white font-medium">Kwame Mensah</p>
+                <p class="text-gray-500 text-xs">kwame@example.com</p>
+              </div>
+            </div>
+          </td>
+          <td class="px-4 py-4">
+            <span class="text-teal-400 bg-teal-500/10 border border-teal-500/20 text-xs px-2.5 py-1 rounded-full">Editor</span>
+          </td>
+          <td class="px-4 py-4">
+            <span class="flex items-center gap-1.5 text-yellow-400 text-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-yellow-400"></span> Pending
+            </span>
+          </td>
+          <td class="px-4 py-4 text-gray-400 text-sm">Mar 3, 2025</td>
+          <td class="px-4 py-4">
+            <button class="text-gray-500 hover:text-white transition">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/>
+              </svg>
+            </button>
+          </td>
+        </tr>
+ 
+        <!-- Row 3 -->
+        <tr class="hover:bg-white/5 transition">
+          <td class="px-6 py-4">
+            <input type="checkbox" class="rounded bg-white/10 border-white/20 accent-purple-500"/>
+          </td>
+          <td class="px-4 py-4">
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-green-600 flex items-center justify-center text-white text-xs font-bold flex-shrink-0">EA</div>
+              <div>
+                <p class="text-white font-medium">Efua Asante</p>
+                <p class="text-gray-500 text-xs">efua@example.com</p>
+              </div>
+            </div>
+          </td>
+          <td class="px-4 py-4">
+            <span class="text-blue-400 bg-blue-500/10 border border-blue-500/20 text-xs px-2.5 py-1 rounded-full">Developer</span>
+          </td>
+          <td class="px-4 py-4">
+            <span class="flex items-center gap-1.5 text-green-400 text-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-green-400"></span> Active
+            </span>
+          </td>
+          <td class="px-4 py-4 text-gray-400 text-sm">Feb 28, 2025</td>
+          <td class="px-4 py-4">
+            <button class="text-gray-500 hover:text-white transition">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/>
+              </svg>
+            </button>
+          </td>
+        </tr>
+ 
+        <!-- Row 4 -->
+        <tr class="hover:bg-white/5 transition">
+          <td class="px-6 py-4">
+            <input type="checkbox" class="rounded bg-white/10 border-white/20 accent-purple-500"/>
+          </td>
+          <td class="px-4 py-4">
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-red-500 flex items-center justify-center text-white text-xs font-bold flex-shrink-0">KO</div>
+              <div>
+                <p class="text-white font-medium">Kofi Owusu</p>
+                <p class="text-gray-500 text-xs">kofi.o@example.com</p>
+              </div>
+            </div>
+          </td>
+          <td class="px-4 py-4">
+            <span class="text-gray-400 bg-white/5 border border-white/10 text-xs px-2.5 py-1 rounded-full">Viewer</span>
+          </td>
+          <td class="px-4 py-4">
+            <span class="flex items-center gap-1.5 text-gray-500 text-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-gray-500"></span> Inactive
+            </span>
+          </td>
+          <td class="px-4 py-4 text-gray-400 text-sm">Apr 1, 2025</td>
+          <td class="px-4 py-4">
+            <button class="text-gray-500 hover:text-white transition">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/>
+              </svg>
+            </button>
+          </td>
+        </tr>
+ 
+      </tbody>
+    </table>
+ 
+    <!-- Footer -->
+    <div class="flex items-center justify-between px-6 py-4 border-t border-white/10">
+      <p class="text-gray-500 text-sm">Showing 4 of 6 users</p>
+      <div class="flex items-center gap-1">
+        <button class="w-8 h-8 flex items-center justify-center rounded-lg text-gray-500 hover:bg-white/10 hover:text-white transition text-sm">‹</button>
+        <button class="w-8 h-8 flex items-center justify-center rounded-lg bg-purple-600 text-white text-sm font-medium">1</button>
+        <button class="w-8 h-8 flex items-center justify-center rounded-lg text-gray-400 hover:bg-white/10 hover:text-white transition text-sm">2</button>
+        <button class="w-8 h-8 flex items-center justify-center rounded-lg text-gray-500 hover:bg-white/10 hover:text-white transition text-sm">›</button>
+      </div>
+    </div>
+  </div>
+    </section>
+
+    <h2 class="text-white text-2xl font-bold text-center mt-10 mb-2">Content Section — Single Column</h2>
+  <section class="flex flex-col items-center px-6 py-12 sm:px-16 sm:py-16 bg-slate-800/40 border border-slate-700 rounded-xl m-5">
+    <div class="max-w-2xl w-full text-center sm:text-left">
+ 
+      <span class="inline-block text-xs font-mono text-yellow-400 bg-yellow-400/10 border border-yellow-400/20 px-3 py-1 rounded-full mb-6">
+        max-w-2xl · centred via items-center
+      </span>
+ 
+      <h2 class="text-2xl sm:text-3xl font-bold text-white mb-4">Section Title Here</h2>
+ 
+      <p class="text-slate-400 leading-relaxed mb-4">
+        This section uses <code class="text-yellow-300 bg-slate-700 px-1 rounded text-xs">flex flex-col items-center</code> on the outer container. Because
+        <code class="text-yellow-300 bg-slate-700 px-1 rounded text-xs">flex-direction</code> is column,
+        <code class="text-yellow-300 bg-slate-700 px-1 rounded text-xs">align-items</code> now controls the <em class="text-white">horizontal</em> axis — centering the inner box.
+      </p>
+ 
+      <p class="text-slate-400 leading-relaxed">
+        The inner div uses <code class="text-yellow-300 bg-slate-700 px-1 rounded text-xs">max-w-2xl</code> to keep lines comfortably readable, then
+        <code class="text-yellow-300 bg-slate-700 px-1 rounded text-xs">w-full</code> so it stretches up to that limit.
+      </p>
+ 
+    </div>
+  </section>
+ 
+ 
+
+  <!-- FOOTER -->
+  <footer class="flex flex-col sm:flex-row gap-8 px-8 py-12 sm:px-10 bg-slate-900 border border-slate-700 rounded-xl justify-between m-5 mb-10">
+ 
+    <!-- Col 1: Brand -->
+    <div class="flex-1 flex flex-col gap-2">
+      <div class="flex items-center gap-2 mb-1">
+        <div class="w-8 h-8 rounded-md bg-violet-700 flex items-center justify-center text-white font-bold text-sm">M</div>
+        <strong class="text-white font-semibold">MyBrand</strong>
+      </div>
+      <p class="text-slate-500 text-sm">© 2024 MyBrand.</p>
+      <p class="text-slate-500 text-sm">All rights reserved.</p>
+      <p class="text-slate-500 text-sm">Built with Tailwind CSS</p>
+    </div>
+ 
+    <!-- Col 2: Quick Links -->
+    <div class="flex-1 flex flex-col gap-2">
+      <p class="font-semibold text-white text-sm mb-1">Quick Links</p>
+      <a href="#" class="text-slate-400 hover:text-white text-sm transition">Home</a>
+      <a href="#" class="text-slate-400 hover:text-white text-sm transition">About</a>
+      <a href="#" class="text-slate-400 hover:text-white text-sm transition">Services</a>
+      <a href="#" class="text-slate-400 hover:text-white text-sm transition">Apply Now</a>
+    </div>
+ 
+    <!-- Col 3: Contact -->
+    <div class="flex-1 flex flex-col gap-2">
+      <p class="font-semibold text-white text-sm mb-1">Contact</p>
+      <span class="text-slate-400 text-sm">hello@mybrand.com</span>
+      <span class="text-slate-400 text-sm">+233 20 000 0000</span>
+      <span class="text-slate-400 text-sm">Accra, Ghana</span>
+    </div>
+ 
+  </footer>
+</body>
+</html>
